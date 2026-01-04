@@ -1,0 +1,104 @@
+body{
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin-left: 50px;
+  /* background-color: aquamarine; */
+
+   background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.35)
+    ),
+    url("img/background.jpg") center / cover no-repeat fixed; 
+} 
+
+.login-box{
+    background: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form {
+  background: white;
+  padding: 15px;
+  width: 300px;
+  margin-bottom: 20px;
+  align-items: center;
+  margin: 0 auto;
+}
+
+h1,h2,h3{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #fff;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 8px;
+  margin-top: 20px;
+  
+}
+
+input {
+  width: 90%;
+  padding:8px;
+  margin-bottom: 10px;
+
+}
+
+select, button {
+  width: 96%;
+  padding: 8px;
+  margin-bottom: 10px;
+
+
+}
+table {
+  background: white;
+  width: 80%;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+  margin-left: 90px;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.formulario {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: 0 auto;          /* centra el formulario */
+  text-align: center;     /* centra botones y links */
+}
+
+.formulario button,
+.formulario .btn-link {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.btn-logout{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dc3545; /* rojo */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover{
+    background-color: #b02a37;
+}
